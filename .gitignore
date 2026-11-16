@@ -1,0 +1,3 @@
+# 520M 原厂 blob，按 proprietary-files.txt 可从原厂包重抽（extract-files.sh）
+# 不纳入版本控制，避免 git objects 再复制一份
+proprietary/
